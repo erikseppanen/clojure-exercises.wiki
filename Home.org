@@ -1,0 +1,59 @@
+Welcome to the clojure-exercises wiki!
+
+* artist-mode & ditaa (DIagrams Though Ascii Art)
+- helpful video: https://www.youtube.com/watch?v=cIuX87Xo8Fc
+- C-c inside this region to evaluate it:
+#+begin_src ditaa :file img/test-diagram.png :cmdline -r -s 0.8
+    +-----------+        +---------+
+    |    PLC    |        |         |
+    |  Network  +<------>+   PLC   +<---=---------+
+    |    cRED   |        |  c707   |              |
+    +-----------+        +----+----+              |
+                              ^                   |
+                              |                   |
+                              |  +----------------|-----------------+
+                              |  |                |                 |
+                              v  v                v                 v
+      +----------+       +----+--+--+      +-------+---+      +-----+-----+       Windows clients
+      |          |       |          |      |           |      |           |      +----+      +----+
+      | Database +<----->+  Shared  +<---->+ Executive +<-=-->+ Operator  +<---->|cYEL| . . .|cYEL|<----------------------
+      |   c707   |       |  Memory  |      |   c707    |      | Server    |      |    |      |    |
+      +--+----+--+       |{d} cGRE  |      +------+----+      |   c707    |      +----+      +----+
+         ^    ^          +----------+             ^           +-------+---+
+         |    |                                   |
+         |    +--------=--------------------------+
+         v
++--------+--------+
+|                 |
+| Millwide System |            -------- Data ---------
+| cBLU            |            --=----- Signals ---=--
++-----------------+
+#+end_src
+
+* test
+#+begin_src ditaa :file img/test-diagram.png :cmdline -r -s 0.8
+    +-----------+        +---------+
+    |    PLC    |        |         |
+    |  Network  +<------>+   PLC   +<---=---------+
+    |    cRED   |        |  c707   |              |
+    +-----------+        +----+----+              |
+                              ^                   |
+                              |                   |
+                              |  +----------------|-----------------+
+                              |  |                |                 |
+                              v  v                v                 v                                                                                         +----------------------+
+      +----------+       +----+--+--+      +-------+---+      +-----+-----+       Windows clients                                                             |                      |
+      |          |       |          |      |           |      |           |      +----+      +----+                                                           |                      |
+      | Database +<----->+  Shared  +<---->+ Executive +<-=-->+ Operator  +<---->|cYEL| . . .|cYEL|<--------------------------------------------------------->|    TESTING           |
+      |   c707   |       |  Memory  |      |   c707    |      | Server    |      |    |      |    |                                                           |    WIDTH             |
+      +--+----+--+       |{d} cGRE  |      +------+----+      |   c707    |      +----+      +----+                                                           |                      |
+         ^    ^          +----------+             ^           +-------+---+                                                                                   |                      |
+         |    |                                   |                                                                                                           +----------------------+
+         |    +--------=--------------------------+
+         v
++--------+--------+
+|                 |
+| Millwide System |            -------- Data ---------
+| cBLU            |            --=----- Signals ---=--
++-----------------+
+#+end_src
